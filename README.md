@@ -2,6 +2,11 @@
 
 A modern single-page e-commerce storefront focused on clarity, speed, and smooth user interactions.
 
+## Live Demo
+
+Visit the live project: **[smart-shop-rust.vercel.app](https://smart-shop-rust.vercel.app/)**  
+Hosted on Vercel with static deployment.
+
 ## Why SmartShop
 
 SmartShop is designed to keep online shopping simple and trustworthy:
@@ -46,12 +51,10 @@ python -m http.server 5500
 
 Then open `http://localhost:5500`.
 
-## Deploy
+## Deployment
 
-### Vercel
-
-The repository already includes `vercel.json` for static hosting.  
-Import the project into Vercel and deploy directly.
+This project is already deployed on Vercel.  
+Production URL: [https://smart-shop-rust.vercel.app/](https://smart-shop-rust.vercel.app/)
 
 ## License
 
